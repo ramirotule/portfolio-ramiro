@@ -5,6 +5,7 @@ export const PERSONAL_DATA = {
   location: "Santa Rosa, La Pampa, Argentina",
   stack: [
     "React.js",
+    "Next.js",
     "React Native",
     "TypeScript",
     "Python",
@@ -21,7 +22,6 @@ export const PERSONAL_DATA = {
     "React Testing Library",
     "Sass",
     "Tailwind CSS",
-    "Styled Components",
   ],
   socials: {
     linkedin: "https://linkedin.com/in/ramirotule",

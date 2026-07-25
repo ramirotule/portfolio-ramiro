@@ -30,7 +30,7 @@
     "type_exp_own": "Experience (Own Projects)",
     "type_exp_gov": "Experience (Gov)",
     "type_exp_detail": "Experience (Project Details)",
-    "lang_en_desc": "Professional proficiency in English (B2 level). Experience in US-based projects and daily engineering collaboration.",
+    "lang_en_desc": "Professional proficiency in English (C1 level). Experience in US-based projects and daily engineering collaboration.",
     "lang_es_desc": "Native speaker from Argentina with high communication skills."
   },
   "about": {
@@ -117,12 +117,12 @@
     "title_prefix": "Continuous",
     "title_highlight": "Learning",
     "subtitle": "Expanding my stack and exploring new frontiers.",
-    "python_title": "Python & AI",
-    "python_desc": "Actively learning Python oriented towards Artificial Intelligence. I am exploring the foundations of machine learning, neural networks, and how to integrate AI directly into new and existing codebases.",
-    "nextjs_title": "Next.js Architecture",
-    "nextjs_desc": "Currently diving deeper into Next.js 14/15, App Router, and React Server Components. Building full-stack implementations to maximize SEO and minimize time-to-interactive for end users.",
-    "ai_title": "AI Workflows",
-    "ai_desc": "Getting more involved with AI learning, understanding how LLMs reason, and using autonomous agents to accelerate development cycles and design systems."
+    "ml_title": "Machine Learning & AI",
+    "ml_desc": "Actively learning Python applied to Artificial Intelligence: neural network foundations, model training, and how to embed intelligence directly into new and existing codebases, not just consume it through an API.",
+    "rag_title": "RAG & AI-Native Tooling",
+    "rag_desc": "Working daily inside AI-native editors like Cursor and Antigravity, building RAG pipelines to ground LLMs in real project context, and orchestrating autonomous agents that turn a well-written prompt into production-ready code.",
+    "sdd_title": "Spec-Driven Development",
+    "sdd_desc": "Spent over a month leading a Spec-Driven Development initiative, using OpenSpec and the Gentle-AI framework to turn raw requirements into proposals, specs, and tasks before a single line of code was written. AI accelerates execution; discipline in the specification is what makes it ship correctly."
   },
   "mission": {
     "protocol": "OPERATING PROTOCOL",
@@ -163,7 +163,7 @@
     "moreInfo": "More Info",
     "close": "Close",
     "languages_title": "Languages",
-    "english_level": "English B2 (Upper Intermediate)",
+    "english_level": "English C1 (Upper Intermediate)",
     "spanish_level": "Spanish (Native)",
     "tools_title": "Workflow Tools",
     "methodology_title": "Agile Work Methodologies",

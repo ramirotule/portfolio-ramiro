@@ -440,30 +440,30 @@ function App() {
                       <div className="glass p-6 border-white/5">
                         <Cpu size={24} className="text-tertiary mb-6" />
                         <h4 className="text-white font-display uppercase tracking-widest text-sm mb-4">
-                          {t("interests_section.python_title")}
+                          {t("interests_section.ml_title")}
                         </h4>
                         <p className="text-[#adaaab] text-xs leading-relaxed">
-                          {t("interests_section.python_desc")}
+                          {t("interests_section.ml_desc")}
                         </p>
                       </div>
 
                       <div className="glass p-6 border-white/5">
                         <Zap size={24} className="text-primary mb-6" />
                         <h4 className="text-white font-display uppercase tracking-widest text-sm mb-4">
-                          {t("interests_section.nextjs_title")}
+                          {t("interests_section.rag_title")}
                         </h4>
                         <p className="text-[#adaaab] text-xs leading-relaxed">
-                          {t("interests_section.nextjs_desc")}
+                          {t("interests_section.rag_desc")}
                         </p>
                       </div>
 
                       <div className="glass p-6 border-white/5">
                         <Activity size={24} className="text-secondary mb-6" />
                         <h4 className="text-white font-display uppercase tracking-widest text-sm mb-4">
-                          {t("interests_section.ai_title")}
+                          {t("interests_section.sdd_title")}
                         </h4>
                         <p className="text-[#adaaab] text-xs leading-relaxed">
-                          {t("interests_section.ai_desc")}
+                          {t("interests_section.sdd_desc")}
                         </p>
                       </div>
                     </div>

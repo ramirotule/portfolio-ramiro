@@ -30,7 +30,7 @@
     "type_exp_own": "Proyectos Propios",
     "type_exp_gov": "Experiencia (Gov)",
     "type_exp_detail": "Detalles de Proyecto",
-    "lang_en_desc": "Competencia profesional en inglés (nivel B2). Experiencia en proyectos basados en EE. UU. y colaboración diaria en ingeniería.",
+    "lang_en_desc": "Competencia profesional en inglés (nivel C1). Experiencia en proyectos basados en EE. UU. y colaboración diaria en ingeniería.",
     "lang_es_desc": "Hablante nativo de Argentina con altas habilidades de comunicación."
   },
   "about": {
@@ -118,12 +118,12 @@
     "title_prefix": "Aprendizaje",
     "title_highlight": "Continuo",
     "subtitle": "Expandiendo mi stack y explorando nuevas fronteras.",
-    "python_title": "Python e IA",
-    "python_desc": "Aprendiendo activamente Python orientado a la Inteligencia Artificial. Estoy explorando los fundamentos del aprendizaje automático, redes neuronales y cómo integrar la IA directamente en proyectos nuevos y existentes.",
-    "nextjs_title": "Arquitectura Next.js",
-    "nextjs_desc": "Actualmente profundizando en Next.js 14/15, App Router y React Server Components. Construyendo implementaciones full-stack para maximizar el SEO y minimizar el tiempo de interacción para los usuarios finales.",
-    "ai_title": "Workflows de IA",
-    "ai_desc": "Involucrándome más con el aprendizaje por IA, entendiendo cómo razonan los LLMs y utilizando agentes autónomos para acelerar los ciclos de desarrollo y los sistemas de diseño."
+    "ml_title": "Machine Learning e IA",
+    "ml_desc": "Aprendiendo Python aplicado a Inteligencia Artificial: fundamentos de redes neuronales, entrenamiento de modelos y cómo integrar inteligencia directamente en código nuevo y existente, no solo consumirla a través de una API.",
+    "rag_title": "RAG y herramientas AI-native",
+    "rag_desc": "Trabajo a diario en editores AI-native como Cursor y Antigravity, construyendo pipelines de RAG para anclar los LLMs al contexto real del proyecto, y orquestando agentes autónomos que convierten un prompt bien escrito en código listo para producción.",
+    "sdd_title": "Spec-Driven Development",
+    "sdd_desc": "Lideré durante más de un mes una iniciativa de Spec-Driven Development, usando OpenSpec y el framework Gentle-AI para convertir requerimientos crudos en propuestas, specs y tareas antes de escribir una sola línea de código. La IA acelera la ejecución; la disciplina en la especificación es lo que hace que ese código funcione bien."
   },
   "mission": {
     "protocol": "PROTOCOLO OPERATIVO",
@@ -164,7 +164,7 @@
     "moreInfo": "Más Información",
     "close": "Cerrar",
     "languages_title": "Idiomas",
-    "english_level": "Inglés B2 (Upper Intermediate)",
+    "english_level": "Inglés C1 (Upper Intermediate)",
     "spanish_level": "Español (Nativo)",
     "tools_title": "Herramientas de Workflow",
     "methodology_title": "Metodologías Ágiles de Trabajo",

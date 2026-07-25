@@ -55,9 +55,10 @@ const Hero = () => {
           <div className="flex flex-wrap gap-3 mb-16">
             {[
               "React.js",
+              "Next.js",
               "React Native",
-              "MobX State Tree",
-              "Styled Components",
+              "Zustand",
+              "Tailwind CSS",
             ].map((tech) => (
               <span
                 key={tech}
@@ -128,7 +129,7 @@ const Hero = () => {
                 <p className="pl-6">
                   <span className="text-primary/80">english_level</span>:{" "}
                   <span className="text-tertiary">
-                    'B2 Upper Intermediate',
+                    'C1 Upper Intermediate',
                   </span>
                 </p>
                 <p className="pl-6">
