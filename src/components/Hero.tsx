@@ -124,12 +124,12 @@ const Hero = () => {
                 </p>
                 <p className="pl-6">
                   <span className="text-primary/80">years_experience</span>:{" "}
-                  <span className="text-tertiary">'+6',</span>
+                  <span className="text-tertiary">'+7',</span>
                 </p>
                 <p className="pl-6">
                   <span className="text-primary/80">english_level</span>:{" "}
                   <span className="text-tertiary">
-                    'C1 Upper Intermediate',
+                    'C1',
                   </span>
                 </p>
                 <p className="pl-6">

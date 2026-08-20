@@ -144,15 +144,6 @@ const About = () => {
             
             <div>
               <h3 className="text-white font-display text-sm uppercase tracking-widest mb-3 flex items-center gap-2">
-                <Wrench size={16} className="text-tertiary" /> {t("about.cars_title")}
-              </h3>
-              <p className="text-[#adaaab] text-sm leading-relaxed">
-                {t("about.cars_desc")}
-              </p>
-            </div>
-            
-            <div>
-              <h3 className="text-white font-display text-sm uppercase tracking-widest mb-3 flex items-center gap-2">
                 <Music size={16} className="text-secondary" /> {t("about.music_title")}
               </h3>
               <p className="text-[#adaaab] text-sm leading-relaxed">
