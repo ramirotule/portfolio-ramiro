@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { User, Music, Wrench, Plane, Heart } from "lucide-react";
+import { User, Music, Plane, Heart } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 const About = () => {
