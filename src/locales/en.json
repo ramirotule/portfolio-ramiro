@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "Ramiro Toulemonde",
-    "role": "Senior Frontend Developer",
+    "role": "Senior Frontend Engineer",
     "location": "La Pampa, Argentina"
   },
   "hero": {
@@ -51,18 +51,18 @@
     "soft_skills_html": "I consider myself a proactive professional with excellent soft skills, always eager to learn and ready to take on new challenges. I thrive in collaborative environments where I can contribute to the full development lifecycle—from initial UI/UX concepts to final deployment and quality validation.",
     "journey_p1_html": "My story in technology began in <span class=\"text-white\">2005</span> as a state employee, in A.P.A (Administración Provincial del Agua) where I developed administrative systems using <span class=\"text-white\">Visual FoxPro</span>. This early experience gave me a solid foundation in logic and database management.",
     "ent_title": "Entrepreneurship & Growth",
-    "ent_years": "(2008 – 2021)",
+    "ent_years": "(2008 – 2019)",
     "ent_html": "In 2008, I channeled my technical knowledge into my own business. For over a decade, I managed a computer services and hardware retail store. This period was crucial for developing my proactive mindset and soft skills, as I was directly responsible for technical problem-solving and customer success.",
     "dt_title": "The Digital Transformation",
     "dt_years": "(2019 – 2021)",
-    "dt_p1_html": "In 2019, I was invited back to my original public sector workplace (A.P.A) to lead a critical transition. With a more mature perspective, I proposed and executed the migration of legacy desktop systems to modern web architectures.",
+    "dt_p1_html": "In 2019, I was invited back to my original public sector workplace (A.P.A) to help with a critical transition. With a more mature perspective, I contributed to migrating legacy Visual FoxPro desktop systems to modern web architectures.",
     "dt_p2_html": "Using <span class=\"text-primary\">React</span>, <span class=\"text-primary\">Firebase</span>, and <span class=\"text-primary\">Bootstrap</span>, I successfully migrated key administrative modules, including:",
     "dt_points": [
       "Procurement & Purchasing Systems",
       "Inventory & Warehouse Management",
       "Human Resources & Payroll"
     ],
-    "dt_p3_html": "This experience was a turning point, allowing me to master modern frontend workflows before transitioning fully into the private sector at <a href=\"https://www.temperies.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-white hover:text-primary transition-colors underline underline-offset-4 decoration-white/30 hover:decoration-primary/60\">Temperies</a> in 2022 until Present.",
+    "dt_p3_html": "This experience was a turning point, allowing me to master modern frontend workflows before transitioning fully into the private sector at <a href=\"https://www.temperies.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-white hover:text-primary transition-colors underline underline-offset-4 decoration-white/30 hover:decoration-primary/60\">Temperies</a> (2022 – 2026), delivering production software for U.S.-based product teams. Since September 2026 I have been at WES IT, building a white-label, multi-tenant digital wallet platform in React Native.",
     "profile_title": "Professional Profile",
     "journey_title": "My Professional Journey",
     "beyond_coding": "BEYOND CODING (My Most Important Project)",
@@ -96,6 +96,10 @@
       "alkila": {
         "title": "Alkila",
         "content": "Real estate platform focused on the Santa Rosa market. Developed with React, Tailwind, and Supabase, it offers an advanced filtering and search system for efficient local property matching."
+      },
+      "nodoinmo": {
+        "title": "NodoInmo",
+        "content": "Complete real estate management system built in React.js, 100% mobile and styled with Tailwind CSS as a mobile-first layer. Manages properties, owners and tenants, every rental and sale (with IPC/ICL rental adjustment indicators), role-based sections per agency and a Pro plan, and automatically publishes listings to social networks. Includes a Ctrl+K quick search."
       },
       "raminformatica": {
         "title": "RAM Informática",
@@ -172,34 +176,34 @@
       "Sprints Refinement"
     ],
     "tabs": {
-      "us": "USA Experience",
+      "us": "Professional Experience",
       "own": "Own Projects",
       "government": "Government Projects",
       "interests": "Timeline Experience"
     },
     "summary_title": "Professional Journey",
-    "summary_text": "I have 6 years of experience as a Frontend Developer in the IT private sector, specializing in building scalable and efficient solutions. During my time at Fasterway, I led critical projects that directly impacted both user experience and technical stability.\n\nOne of my biggest challenges was implementing Push Notifications from scratch, designing the entire messaging architecture. I also managed the app's most significant technological leap: the migration from React Native 0.73 to 0.84. This involved adopting the Fabric architecture, which required a deep refactor and the migration of numerous libraries to align with the new rendering engine.\n\nRegarding observability, I successfully integrated Google Analytics and Microsoft Clarity across both mobile and desktop platforms, enabling data-driven decision-making. I also spearheaded a complete refactor of the web platform, migrating 6-year-old legacy class components to functional components and Hooks, significantly improving code maintainability and performance.\n\nLastly, I am well-versed in the full deployment lifecycle, managing DEV, QA, and PROD environments for both iOS and Android, including Store submissions. To streamline our workflow, I proposed and implemented a structured branching methodology, which ensured stable releases for the QA team and minimized the risk of merging buggy code into production builds.",
+    "summary_text": "I am a Senior Frontend Engineer with 7+ years of experience building web and mobile applications, including 4+ years delivering production software for U.S.-based product teams in Fintech, HealthTech and enterprise. I specialize in React, React Native, Next.js and TypeScript.\n\nToday I work at WES IT on a white-label, multi-tenant digital wallet platform: a shared wallet core and business logic live in one repository, while tenant-specific configuration (themes, colors, icons, assets and copy) lives in another, and tenant-driven builds assemble brand-specific mobile apps from both.\n\nAt Temperies I built intermittent fasting and health-tracking features for FasterWay (~30,000 daily users), including the UI layer for AI food logging via voice and photo. I was one of three engineers on a one-month React Native migration to meet Google Play and App Store SDK requirements, and on Arculix I replaced Blueprint JS with Material UI and introduced lazy loading, raising Lighthouse performance from 60 to 95.\n\nI also mentored two junior developers over a year and conducted frontend technical interviews across roughly six hiring processes. I am fully remote and contractor-ready.",
     "data": {
       "us": [
         {
           "id": "temperies",
           "company": "TEMPERIES",
-          "role": "Senior Frontend Developer",
-          "period": "03/2022 — PRESENT",
-          "status": "CURRENT ENGAGEMENT",
+          "role": "Senior Frontend Engineer",
+          "period": "03/2022 — 09/2026",
+          "status": "PREVIOUS ENGAGEMENT",
           "description": [
-            "FasterWay (January 2024 - Present): Fitness & Nutrition platform (Mobile & Web).",
-            "Arculix (July 2022 - December 2023): User security issues, access modes & permissions.",
-            "SecureAuth (May 2022 - July 2022): Theme & Rebranding interface application.",
-            "UMOV (April 2022 - May 2022): HealthTech back-office for clinic user interaction.",
-            "LinkLabs (March 2022 - April 2022): Real-time location system maintenance."
+            "FasterWay (U.S.): Intermittent fasting and health-tracking features for a fitness & nutrition platform with ~30,000 daily users, plus the UI layer for AI food logging via voice and photo.",
+            "React Native migration: One of three engineers on a one-month version migration to meet Google Play and App Store SDK requirements.",
+            "Arculix (U.S.): Replaced Blueprint JS with Material UI and introduced lazy loading, improving Lighthouse performance from 60 to 95.",
+            "UMOV (Chile) & SecureAuth: Clinic administration back office from high-fidelity Figma designs, and a theme & rebranding project for an enterprise IAM product.",
+            "Mentored two junior developers over one year and conducted frontend technical interviews across ~6 hiring processes."
           ],
           "projects": {
             "fasterway": {
-              "title": "Faster Way to Fat Loss",
-              "content": "Comprehensive transformation of a premier fitness/nutrition platform. For Web, I developed a control center for coaches using React JS and Material UI. For Mobile, I worked with React Native (v0.84), implementing Fabric Architecture for high performance. Integrated AI utilities for food tracking via voice and image recognition, and a custom chatbot.",
+              "title": "FasterWay (U.S.)",
+              "content": "Built intermittent fasting and health-tracking features for a fitness and nutrition platform serving approximately 30,000 daily users. Delivered the UI layer for AI food logging via voice and photo input using a third-party recognition service. Web control center for coaches (React JS, Material UI) and mobile app (React Native, Fabric).",
               "stack": [
-                "React Native 0.84",
+                "React Native",
                 "React JS",
                 "MobX State Tree",
                 "Styled Components",
@@ -208,55 +212,80 @@
                 "AI Features"
               ]
             },
-            "arculix": {
-              "title": "Arculix (USA)",
-              "content": "Starting from scratch in a project to manage user security issues, access modes, and permissions. Created new customized components based on BlueprintJS library according to specific client requirements.",
+            "rn": {
+              "title": "React Native Migration",
+              "content": "One of three engineers on a one-month version migration to meet Google Play and App Store SDK requirements. Patched and upgraded incompatible third-party libraries.",
               "stack": [
-                "React JS",
-                "Redux Toolkit",
-                "Storybook",
-                "Blueprint JS",
-                "GraphQL",
-                "Jira"
+                "React Native",
+                "Fabric",
+                "iOS",
+                "Android",
+                "App Store",
+                "Google Play"
               ]
             },
-            "secureauth": {
-              "title": "SecureAuth (USA)",
-              "content": "Collaborated on the Theme & Rebranding initiative, completely transforming the visual aspect and user experience of the interface application.",
+            "arculix": {
+              "title": "Arculix (U.S.)",
+              "content": "Replaced Blueprint JS with Material UI, introduced lazy loading and reduced bundle size, improving Lighthouse performance from 60 to 95 as part of a three-person team.",
               "stack": [
                 "React JS",
-                "CSS",
-                "Figma"
+                "Material UI",
+                "Redux Toolkit",
+                "Storybook",
+                "Lazy Loading",
+                "GraphQL"
               ]
             },
             "umov": {
-              "title": "Umov - Clinic App (CHILE)",
-              "content": "Collaborated on the development of a robust backoffice web application designed to handle complex user interactions and management for medical clinics.",
+              "title": "UMOV (Chile) & SecureAuth",
+              "content": "Shipped a clinic administration back office from high-fidelity Figma designs for UMOV. Delivered a theme and rebranding project for SecureAuth, an enterprise identity and access management product.",
               "stack": [
                 "React JS",
-                "Figma"
-              ]
-            },
-            "linklabs": {
-              "title": "LinkLabs - Real-Time Location (USA)",
-              "content": "Maintained and enhanced a system for real-time location. Added new functionalities based on client needs and resolved critical system bugs.",
-              "stack": [
-                "Vue JS",
-                "Vuetify",
-                "Atlassian Suite",
-                "Figma"
+                "Figma",
+                "CSS",
+                "Theming"
               ]
             }
           },
           "impact": [
             {
-              "label": "PERFORMANCE GAIN",
-              "value": "40%"
+              "label": "LIGHTHOUSE",
+              "value": "60 → 95"
             },
             {
-              "label": "MAJOR PROJECTS",
-              "value": "4"
+              "label": "DAILY USERS",
+              "value": "~30K"
             }
+          ]
+        },
+        {
+          "id": "wes_it",
+          "company": "WES IT",
+          "role": "Senior Frontend Engineer | React Native",
+          "period": "09/2026 — PRESENT",
+          "status": "CURRENT ENGAGEMENT",
+          "description": [
+            "Contributed to a white-label, multi-tenant digital wallet platform built with React Native and TypeScript, designed to migrate an existing wallet to a multi-brand ecosystem.",
+            "Implemented a modular architecture across two repositories, separating shared wallet functionality and business logic from tenant-specific configuration.",
+            "Implemented tenant-driven builds that integrate the shared wallet core into brand-specific mobile applications.",
+            "Configured tenant-level branding (themes, colors, icons, assets and application copy), enabling reuse of core functionality across brands."
+          ],
+          "impact": [
+            {
+              "label": "ARCHITECTURE",
+              "value": "Multi-tenant"
+            },
+            {
+              "label": "REPOSITORIES",
+              "value": "2"
+            }
+          ],
+          "stack": [
+            "React Native",
+            "TypeScript",
+            "White-label",
+            "Multi-tenant",
+            "Shared Core"
           ]
         }
       ],
@@ -268,17 +297,39 @@
           "period": "2022 — PRESENT",
           "status": "ENTREPRENEURIAL VENTURES",
           "description": [
-            "StockAutos: Automotive management system with multi-platform automation.",
+            "Telemedicine Platform: Appointments, patient management, clinician chat and Jitsi video calls.",
+            "NodoInmo: Complete mobile-first system for agencies: rentals, sales and automatic social media publishing.",
+            "StockAutos: Production vehicle inventory and social-media publishing app for dealerships, with n8n listing automation.",
             "Alkila: Full-scale real estate marketplace for the local market.",
-            "RAM Informática: E-commerce & Dashboard with Python pricing bot.",
+            "RAM Informática: E-commerce & Dashboard with 400+ products and a Python pricing bot.",
             "deTaquito: Extreme performance mobile showcase (Fabric Architecture).",
             "ControlGastos Web: FinTech responsive app for financial tracking.",
             "ControlGastos Mobile: Native app with shared PostgreSQL database."
           ],
           "projects": {
+            "telemedicine": {
+              "title": "Telemedicine Platform",
+              "content": "Next.js, TypeScript and Tailwind CSS application with appointments, patient management, clinician chat and Jitsi video consultations.",
+              "stack": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "Jitsi"
+              ]
+            },
+            "realestate": {
+              "title": "NodoInmo",
+              "content": "Complete real estate management system built in React.js, 100% mobile and styled with Tailwind CSS as a mobile-first layer. Manages properties, owners and tenants, every rental and sale (with IPC/ICL rental adjustment indicators), role-based sections per agency and a Pro plan, and automatically publishes listings to social networks. Includes a Ctrl+K quick search.",
+              "stack": [
+                "React.js",
+                "Tailwind CSS",
+                "Mobile-first",
+                "Social Media Automation"
+              ]
+            },
             "stockautos": {
               "title": "StockAutos",
-              "content": "A high-performance automotive inventory management system. I built an autonomous workflow using n8n that processes vehicle data and automatically publishes to Facebook Marketplace, Instagram, and web portals. Features a robust backend on Supabase.",
+              "content": "A production vehicle inventory and social-media publishing application for dealerships. I built an autonomous workflow using n8n that processes vehicle data and automatically publishes listings to Facebook Marketplace, Instagram, and web portals. Features a robust backend on Supabase.",
               "stack": [
                 "React",
                 "n8n",
@@ -298,7 +349,7 @@
             },
             "ram": {
               "title": "RAM Informática",
-              "content": "Designed an integrated e-commerce and administrative dashboard. Included a custom Python automation script that processes WhatsApp messages from tech suppliers to recalculate profit margins in real-time.",
+              "content": "Live storefront and catalog administration dashboard supporting bulk updates across 400+ products and price benchmarking across three suppliers. A Python script processes supplier WhatsApp messages to recalculate profit margins in real-time.",
               "stack": [
                 "React",
                 "Python",
@@ -345,7 +396,7 @@
             },
             {
               "label": "PROJECTS",
-              "value": "5"
+              "value": "7"
             }
           ]
         }
@@ -358,12 +409,14 @@
           "period": "03/2019 — 01/2022 // LA PAMPA",
           "status": "PREVIOUS ROLE",
           "description": [
-            "I led the migration of legacy systems from Visual FoxPro to modern web applications built with React.",
-            "I developed critical modules for human resources, personnel management, leave tracking, payroll, and inventory control for vehicles and assets for the administration."
+            "Helped migrate legacy Visual FoxPro administrative systems to React.js single-page applications for public-sector staff.",
+            "Developed personnel, leave tracking, purchasing, stock control and budgeting modules; integrated Firebase for data retrieval, updates, validation and synchronization.",
+            "Built responsive interfaces, reusable components, forms, navigation and data visualization; improved usability, cross-browser responsiveness and reliability with the IT team."
           ],
           "stack": [
             "React",
-            "Bootstrap",
+            "JavaScript",
+            "Bootstrap 4",
             "Firebase",
             "Visual FoxPro"
           ],
@@ -389,8 +442,8 @@
         {
           "id": "t2",
           "company": "RAM Informática",
-          "role": "Personal Shop Management",
-          "period": "August 2008 — October 2021"
+          "role": "Founder & Developer",
+          "period": "2008 — 2019"
         },
         {
           "id": "t3",
@@ -468,8 +521,14 @@
           "id": "t14",
           "company": "Temperies (FasterWay)",
           "role": "FasterWay Project",
-          "period": "January 2026 — PRESENT",
+          "period": "January 2026 — September 2026",
           "isTemperies": true
+        },
+        {
+          "id": "t15",
+          "company": "WES IT",
+          "role": "Senior Frontend Engineer | React Native",
+          "period": "September 2026 — PRESENT"
         }
       ]
     }

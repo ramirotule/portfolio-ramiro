@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "Ramiro Toulemonde",
-    "role": "Desarrollador Senior Frontend",
+    "role": "Ingeniero Frontend Senior",
     "location": "La Pampa, Argentina"
   },
   "hero": {
@@ -38,7 +38,7 @@
     "evolution": "Evolución",
     "origin": "Origen y",
     "frontend": "Frontend",
-    "profile_html": "Soy un Especialista Frontend dedicado con más de <span class=\"text-white\">6 años de experiencia</span> creando aplicaciones web y móviles de alto rendimiento. Mi experiencia radica en el ecosistema <span class=\"text-primary\">React JS & React Native</span>, donde aprovecho <span class=\"text-secondary\">TypeScript</span> para construir arquitecturas robustas y type-safe que resisten el paso del tiempo.",
+    "profile_html": "Soy un Especialista Frontend dedicado con más de <span class=\"text-white\">7 años de experiencia</span> creando aplicaciones web y móviles de alto rendimiento. Mi experiencia radica en el ecosistema <span class=\"text-primary\">React JS & React Native</span>, donde aprovecho <span class=\"text-secondary\">TypeScript</span> para construir arquitecturas robustas y type-safe que resisten el paso del tiempo.",
     "qa_title": "Filosofía Técnica y",
     "qa_mindset": "Mentalidad QA",
     "qa_html": "Lo que distingue mi enfoque es una mentalidad de \"calidad primero\" formada por mi experiencia en <span class=\"text-white\">Aseguramiento de Calidad (QA)</span>. Habiendo pasado tiempo en un rol de QA, veo el código a través de una lente muy crítica, anticipando casos de borde y posibles fallas mucho antes de que lleguen a producción. Soy un firme defensor de:",
@@ -51,18 +51,18 @@
     "soft_skills_html": "Me considero un profesional proactivo con excelentes habilidades blandas, siempre con ganas de aprender y listo para asumir nuevos desafíos. Prospero en entornos colaborativos donde puedo contribuir al ciclo completo de desarrollo, desde los conceptos iniciales de UI/UX hasta el despliegue final y la validación de calidad.",
     "journey_p1_html": "Mi historia en la tecnología comenzó en <span class=\"text-white\">2005</span> como empleado estatal, en A.P.A (Administración Provincial del Agua) donde desarrollé sistemas administrativos utilizando <span class=\"text-white\">Visual FoxPro</span>. Esta experiencia inicial me dio una base sólida en lógica y gestión de bases de datos.",
     "ent_title": "Emprendimiento y Crecimiento",
-    "ent_years": "(2008 – 2021)",
+    "ent_years": "(2008 – 2019)",
     "ent_html": "En 2008, canalicé mis conocimientos técnicos en mi propio negocio. Durante más de una década, administré una tienda minorista de servicios informáticos y hardware. Este período fue crucial para desarrollar mi mentalidad proactiva y habilidades blandas, ya que era directamente responsable de la resolución de problemas técnicos y el éxito del cliente.",
     "dt_title": "La Transformación Digital",
     "dt_years": "(2019 – 2021)",
-    "dt_p1_html": "En 2019, fui invitado a regresar a mi lugar de trabajo original en el sector público (A.P.A) para liderar una transición crítica. Con una perspectiva más madura, propuse y ejecuté la migración de sistemas informáticos heredados a arquitecturas web modernas.",
+    "dt_p1_html": "En 2019, fui invitado a regresar a mi lugar de trabajo original en el sector público (A.P.A) para colaborar en una transición crítica. Con una perspectiva más madura, contribuí a migrar sistemas de escritorio heredados en Visual FoxPro hacia arquitecturas web modernas.",
     "dt_p2_html": "Usando <span class=\"text-primary\">React</span>, <span class=\"text-primary\">Firebase</span> y <span class=\"text-primary\">Bootstrap</span>, migré exitosamente módulos administrativos clave, incluyendo:",
     "dt_points": [
       "Sistemas de Licitación y Compras",
       "Gestión de Inventario y Almacenes",
       "Recursos Humanos y Nóminas"
     ],
-    "dt_p3_html": "Esta experiencia fue un punto de inflexión, permitiéndome dominar los flujos de trabajo de frontend modernos antes de la transición completa al sector privado en <a href=\"https://www.temperies.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-white hover:text-primary transition-colors underline underline-offset-4 decoration-white/30 hover:decoration-primary/60\">Temperies</a> en 2022 hasta la actualidad.",
+    "dt_p3_html": "Esta experiencia fue un punto de inflexión, permitiéndome dominar los flujos de trabajo de frontend modernos antes de la transición completa al sector privado en <a href=\"https://www.temperies.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-white hover:text-primary transition-colors underline underline-offset-4 decoration-white/30 hover:decoration-primary/60\">Temperies</a> (2022 – 2026), entregando software en producción para equipos de producto de EE.UU. Desde septiembre de 2026 trabajo en WES IT, construyendo una plataforma de billetera digital white-label y multi-tenant en React Native.",
     "profile_title": "Perfil Profesional",
     "journey_title": "Mi Trayectoria Profesional",
     "beyond_coding": "MÁS ALLÁ DEL CÓDIGO (Mi Proyecto Más Importante)",
@@ -96,6 +96,10 @@
       "alkila": {
         "title": "Alkila",
         "content": "Plataforma inmobiliaria enfocada en el mercado de Santa Rosa. Desarrollada con React, Tailwind y Supabase, ofrece un sistema avanzado de filtros y búsqueda para conectar inquilinos con propiedades locales de forma eficiente."
+      },
+      "nodoinmo": {
+        "title": "NodoInmo",
+        "content": "Sistema de gestión inmobiliaria completo desarrollado en React.js, 100% mobile y con Tailwind CSS como capa mobile-first. Gestiona propiedades, propietarios e inquilinos, cada alquiler y venta (con indicadores de ajuste IPC/ICL), secciones por rol dentro de cada inmobiliaria y un plan Pro, y publica automáticamente en redes sociales. Incluye búsqueda rápida con Ctrl+K."
       },
       "raminformatica": {
         "title": "RAM Informática",
@@ -172,91 +176,116 @@
       "Sprints Refinement"
     ],
     "tabs": {
-      "us": "Experiencia USA",
+      "us": "Experiencia Profesional",
       "own": "Proyectos Propios",
       "government": "Proyectos Gobierno",
       "interests": "Timeline de Experiencia"
     },
     "summary_title": "Trayectoria Profesional",
-    "summary_text": "Cuento con 6 años de experiencia como Desarrollador Frontend en el sector privado, enfocándome en crear soluciones escalables y eficientes. Durante mi paso por Fasterway, lideré proyectos críticos que impactaron directamente en la experiencia del usuario y la robustez técnica de la plataforma.\n\nUno de mis mayores logros fue la implementación de Push Notifications desde cero, diseñando toda la arquitectura de mensajería. También gestioné la transición tecnológica más importante de la app: la migración de React Native 0.73 a 0.84. Esto implicó adoptar la arquitectura Fabric, lo que requirió un refactor profundo y la actualización de múltiples librerías para alinearse con la nueva filosofía de renderizado de la plataforma.\n\nEn cuanto a observabilidad, integré Google Analytics y Microsoft Clarity tanto en Mobile como en Desktop, permitiendo al equipo tomar decisiones basadas en datos reales. Además, realicé un refactor integral del sitio web principal, migrando componentes de clase con más de 6 años de antigüedad a componentes funcionales con Hooks, mejorando drásticamente la mantenibilidad.\n\nFinalmente, tengo experiencia sólida gestionando el ciclo de vida de las apps, desde el deploy en ambientes de DEV, QA y PROD hasta la publicación en App Store y Play Store. Para optimizar esto, propuse e implementé una metodología de branching ordenada, garantizando entregas estables a QA y minimizando el riesgo de errores en los builds de producción.",
+    "summary_text": "Soy Ingeniero Frontend Senior con más de 7 años de experiencia construyendo aplicaciones web y móviles, incluyendo más de 4 años entregando software en producción para equipos de producto de EE.UU. en Fintech, HealthTech y aplicaciones enterprise. Me especializo en React, React Native, Next.js y TypeScript.\n\nActualmente trabajo en WES IT en una plataforma de billetera digital white-label y multi-tenant: el núcleo compartido de la billetera y la lógica de negocio viven en un repositorio, la configuración específica de cada tenant (temas, colores, íconos, assets y textos) en otro, y los builds por tenant ensamblan aplicaciones móviles de cada marca a partir de ambos.\n\nEn Temperies construí funcionalidades de ayuno intermitente y seguimiento de salud para FasterWay (~30.000 usuarios diarios), incluyendo la capa de UI para registro de comidas con IA por voz y foto. Fui uno de tres ingenieros en una migración de React Native de un mes para cumplir los requisitos de SDK de Google Play y App Store, y en Arculix reemplacé Blueprint JS por Material UI e introduje lazy loading, subiendo el rendimiento en Lighthouse de 60 a 95.\n\nTambién mentoreé a dos desarrolladores junior durante un año y realicé entrevistas técnicas de frontend en aproximadamente seis procesos de selección. Trabajo 100% remoto y disponible como contractor.",
     "data": {
       "us": [
         {
           "id": "temperies",
           "company": "TEMPERIES",
-          "role": "Desarrollador Frontend Senior",
-          "period": "03/2022 — ACTUALIDAD",
-          "status": "COMPROMISO ACTUAL",
+          "role": "Ingeniero Frontend Senior",
+          "period": "03/2022 — 09/2026",
+          "status": "COMPROMISO ANTERIOR",
           "description": [
-            "FasterWay (Enero 2024 - Actualidad): Plataforma Fitness & Nutrition (Mobile & Web).",
-            "Arculix (Julio 2022 - Diciembre 2023): Seguridad, modos de acceso y permisos.",
-            "SecureAuth (Mayo 2022 - Julio 2022): Rebranding e interfaz de aplicación.",
-            "UMOV (Abril 2022 - Mayo 2022): Back-office clínico para interacción de usuarios.",
-            "LinkLabs (Marzo 2022 - Abril 2022): Sistema de ubicación en tiempo real."
+            "FasterWay (EE.UU.): Funcionalidades de ayuno intermitente y seguimiento de salud para una plataforma de fitness y nutrición con ~30.000 usuarios diarios, más la capa de UI para registro de comidas con IA por voz y foto.",
+            "Migración de React Native: Uno de tres ingenieros en una migración de versión de un mes para cumplir los requisitos de SDK de Google Play y App Store.",
+            "Arculix (EE.UU.): Reemplacé Blueprint JS por Material UI e introduje lazy loading, mejorando el rendimiento en Lighthouse de 60 a 95.",
+            "UMOV (Chile) y SecureAuth: Back office de administración clínica desde diseños Figma de alta fidelidad, y proyecto de tema y rebranding para un producto enterprise de IAM.",
+            "Mentoreé a dos desarrolladores junior durante un año y realicé entrevistas técnicas de frontend en ~6 procesos de selección."
           ],
           "projects": {
             "fasterway": {
-              "title": "Faster Way to Fat Loss",
-              "content": "Transformación integral de la plataforma líder en fitness y nutrición. En Web, desarrollé un panel de control para coaches usando React JS y Material UI. En Mobile, trabajé con React Native (v0.84), aplicando Fabric Architecture para alto rendimiento. Integré utilidades de IA para seguimiento de comidas mediante reconocimiento de voz e imagen, además de un chatbot personalizado. Manejo de estado con MobX State Tree y traducción con i18next.",
+              "title": "FasterWay (EE.UU.)",
+              "content": "Construí funcionalidades de ayuno intermitente y seguimiento de salud para una plataforma de fitness y nutrición con aproximadamente 30.000 usuarios diarios. Entregué la capa de UI para registro de comidas con IA por voz y foto usando un servicio de reconocimiento de terceros. Panel de control web para coaches (React JS, Material UI) y app móvil (React Native, Fabric).",
               "stack": [
-                "React Native 0.84",
+                "React Native",
                 "React JS",
                 "MobX State Tree",
                 "Styled Components",
                 "i18next",
                 "Material UI",
-                "Funciones IA"
+                "AI Features"
+              ]
+            },
+            "rn": {
+              "title": "Migración de React Native",
+              "content": "Uno de tres ingenieros en una migración de versión de un mes para cumplir los requisitos de SDK de Google Play y App Store. Parcheé y actualicé librerías de terceros incompatibles.",
+              "stack": [
+                "React Native",
+                "Fabric",
+                "iOS",
+                "Android",
+                "App Store",
+                "Google Play"
               ]
             },
             "arculix": {
-              "title": "Arculix (USA)",
-              "content": "Proyecto iniciado desde cero para la gestión de problemas de seguridad de usuarios, modos de acceso y permisos. Creación de nuevos componentes personalizados basados en BlueprintJS según requerimientos específicos del cliente.",
+              "title": "Arculix (EE.UU.)",
+              "content": "Reemplacé Blueprint JS por Material UI, introduje lazy loading y reduje el tamaño del bundle, mejorando el rendimiento en Lighthouse de 60 a 95 como parte de un equipo de tres personas.",
               "stack": [
                 "React JS",
+                "Material UI",
                 "Redux Toolkit",
                 "Storybook",
-                "Blueprint JS",
-                "GraphQL",
-                "Jira"
-              ]
-            },
-            "secureauth": {
-              "title": "SecureAuth (USA)",
-              "content": "Colaboración en la iniciativa de Rebranding y Personalización de Temas, transformando completamente el aspecto visual y la experiencia de usuario de la aplicación.",
-              "stack": [
-                "React JS",
-                "CSS",
-                "Figma"
+                "Lazy Loading",
+                "GraphQL"
               ]
             },
             "umov": {
-              "title": "Umov - Aplicación Clínica (CHILE)",
-              "content": "Desarrollo de una aplicación web de backoffice robusta diseñada para manejar interacciones complejas de usuarios y administración para clínicas médicas.",
+              "title": "UMOV (Chile) y SecureAuth",
+              "content": "Entregué un back office de administración clínica a partir de diseños Figma de alta fidelidad para UMOV. Realicé un proyecto de tema y rebranding para SecureAuth, un producto enterprise de gestión de identidad y accesos.",
               "stack": [
                 "React JS",
-                "Figma"
-              ]
-            },
-            "linklabs": {
-              "title": "LinkLabs - Sistema de Ubicación Real-Time (USA)",
-              "content": "Mantenimiento y mejora de un sistema de ubicación en tiempo real. Añadí nuevas funcionalidades según las necesidades del cliente y resolví bugs críticos.",
-              "stack": [
-                "Vue JS",
-                "Vuetify",
-                "Atlassian Suite",
-                "Figma"
+                "Figma",
+                "CSS",
+                "Theming"
               ]
             }
           },
           "impact": [
             {
-              "label": "MEJORA RENDIMIENTO",
-              "value": "40%"
+              "label": "LIGHTHOUSE",
+              "value": "60 → 95"
             },
             {
-              "label": "PROYECTOS MAYORES",
-              "value": "4"
+              "label": "USUARIOS DIARIOS",
+              "value": "~30K"
             }
+          ]
+        },
+        {
+          "id": "wes_it",
+          "company": "WES IT",
+          "role": "Ingeniero Frontend Senior | React Native",
+          "period": "09/2026 — ACTUALIDAD",
+          "status": "COMPROMISO ACTUAL",
+          "description": [
+            "Contribuí al desarrollo de una plataforma de billetera digital white-label y multi-tenant con React Native y TypeScript, diseñada para migrar una billetera existente a un ecosistema multi-marca.",
+            "Implementé una arquitectura modular en dos repositorios, separando la funcionalidad y lógica de negocio compartida de la configuración específica de cada tenant.",
+            "Implementé builds por tenant que integran el núcleo compartido de la billetera en aplicaciones móviles específicas de cada marca.",
+            "Configuré el branding por tenant (temas, colores, íconos, assets y textos), permitiendo reutilizar la funcionalidad core entre marcas."
+          ],
+          "impact": [
+            {
+              "label": "ARQUITECTURA",
+              "value": "Multi-tenant"
+            },
+            {
+              "label": "REPOSITORIOS",
+              "value": "2"
+            }
+          ],
+          "stack": [
+            "React Native",
+            "TypeScript",
+            "White-label",
+            "Multi-tenant",
+            "Shared Core"
           ]
         }
       ],
@@ -268,17 +297,39 @@
           "period": "2022 — ACTUALIDAD",
           "status": "EMPRENDIMIENTOS TECNOLÓGICOS",
           "description": [
-            "StockAutos: Gestión automotriz con automatización multiplataforma.",
+            "Plataforma de Telemedicina: Turnos, gestión de pacientes, chat con profesionales y videollamadas con Jitsi.",
+            "NodoInmo: Sistema completo mobile-first para inmobiliarias: alquileres, ventas y publicación automática en redes.",
+            "StockAutos: App de inventario de vehículos y publicación en redes para concesionarias, en producción, con automatización de publicaciones en n8n.",
             "Alkila: Marketplace inmobiliario integral para el mercado local de Santa Rosa.",
-            "RAM Informática: E-commerce y Dashboard con bot de precios en Python.",
+            "RAM Informática: E-commerce y Dashboard con más de 400 productos y bot de precios en Python.",
             "deTaquito: Showcase móvil de alto rendimiento (Fabric Architecture).",
             "ControlGastos Web: Web App responsiva para control financiero.",
             "ControlGastos Mobile: App nativa con base de datos PostgreSQL compartida."
           ],
           "projects": {
+            "telemedicine": {
+              "title": "Plataforma de Telemedicina",
+              "content": "Aplicación en Next.js, TypeScript y Tailwind CSS con turnos, gestión de pacientes, chat con profesionales y videoconsultas con Jitsi.",
+              "stack": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "Jitsi"
+              ]
+            },
+            "realestate": {
+              "title": "NodoInmo",
+              "content": "Sistema de gestión inmobiliaria completo desarrollado en React.js, 100% mobile y con Tailwind CSS como capa mobile-first. Gestiona propiedades, propietarios e inquilinos, cada alquiler y venta (con indicadores de ajuste IPC/ICL), secciones por rol dentro de cada inmobiliaria y un plan Pro, y publica automáticamente en redes sociales. Incluye búsqueda rápida con Ctrl+K.",
+              "stack": [
+                "React.js",
+                "Tailwind CSS",
+                "Mobile-first",
+                "Social Media Automation"
+              ]
+            },
             "stockautos": {
               "title": "StockAutos",
-              "content": "Sistema de gestión de inventario automotriz de alto rendimiento. Construí un flujo autónomo usando n8n que procesa datos de vehículos y publica automáticamente en Facebook Marketplace, Instagram y portales web. Cuenta con un backend robusto en Supabase.",
+              "content": "Aplicación en producción de inventario de vehículos y publicación en redes sociales para concesionarias. Construí un workflow autónomo con n8n que procesa los datos de cada vehículo y publica automáticamente en Facebook Marketplace, Instagram y portales web. Backend robusto sobre Supabase.",
               "stack": [
                 "React",
                 "n8n",
@@ -298,7 +349,7 @@
             },
             "ram": {
               "title": "RAM Informática",
-              "content": "Diseño de un e-commerce y tablero administrativo integrado. Incluye un script de automatización personalizado en Python que procesa mensajes de WhatsApp de proveedores tecnológicos para recalcular márgenes de ganancia en tiempo real.",
+              "content": "Tienda online en producción y dashboard de administración de catálogo con actualizaciones masivas sobre más de 400 productos y comparación de precios entre tres proveedores. Un script en Python procesa mensajes de WhatsApp de proveedores para recalcular márgenes en tiempo real.",
               "stack": [
                 "React",
                 "Python",
@@ -345,7 +396,7 @@
             },
             {
               "label": "PROYECTOS",
-              "value": "5"
+              "value": "7"
             }
           ]
         }
@@ -358,12 +409,14 @@
           "period": "03/2019 — 01/2022 // LA PAMPA",
           "status": "ROL PREVIO",
           "description": [
-            "Lideré la migración de sistemas legacy desde Visual FoxPro hacia aplicaciones web modernas en React.",
-            "Desarrollé módulos críticos para recursos humanos, Gestión de Personal, vacaciones, salarios y control de stock de vehículos y bienes para la administración."
+            "Ayudé a migrar sistemas administrativos legacy en Visual FoxPro hacia aplicaciones React.js de una sola página para personal del sector público.",
+            "Desarrollé módulos de personal, control de licencias, compras, control de stock y presupuesto; integré Firebase para obtención, actualización, validación y sincronización de datos.",
+            "Construí interfaces responsivas, componentes reutilizables, formularios, navegación y visualización de datos; mejoré usabilidad, compatibilidad entre navegadores y confiabilidad junto al equipo de IT."
           ],
           "stack": [
             "React",
-            "Bootstrap",
+            "JavaScript",
+            "Bootstrap 4",
             "Firebase",
             "Visual FoxPro"
           ],
@@ -389,8 +442,8 @@
         {
           "id": "t2",
           "company": "RAM Informática",
-          "role": "Personal Shop Management",
-          "period": "Agosto 2008 — Octubre 2021"
+          "role": "Fundador y Desarrollador",
+          "period": "2008 — 2019"
         },
         {
           "id": "t3",
@@ -468,8 +521,14 @@
           "id": "t14",
           "company": "Temperies (FasterWay)",
           "role": "FasterWay Project",
-          "period": "Enero 2026 — ACTUALIDAD",
+          "period": "Enero 2026 — Septiembre 2026",
           "isTemperies": true
+        },
+        {
+          "id": "t15",
+          "company": "WES IT",
+          "role": "Ingeniero Frontend Senior | React Native",
+          "period": "Septiembre 2026 — ACTUALIDAD"
         }
       ]
     }

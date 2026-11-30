@@ -32,7 +32,7 @@ const Hero = () => {
           <div className="flex items-center gap-3 mb-8">
             <div className="h-6 w-[2px] bg-primary" />
             <span className="text-secondary text-xs font-display uppercase tracking-[0.4em] font-semibold bg-secondary/5 px-2 py-1">
-              Senior Frontend Developer
+              Senior Frontend Engineer
             </span>
           </div>
 
