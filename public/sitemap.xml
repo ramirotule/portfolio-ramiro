@@ -1,39 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.ramirotoulemonde.com.ar/</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/" />
   </url>
   <url>
-    <loc>https://www.ramirotoulemonde.com.ar/about</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.ramirotoulemonde.com.ar/es</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/" />
   </url>
   <url>
     <loc>https://www.ramirotoulemonde.com.ar/projects</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/projects" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/projects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/projects" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/projects</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/projects" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/projects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/projects" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/case-studies</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/case-studies</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/case-studies/white-label-wallet</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies/white-label-wallet" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies/white-label-wallet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies/white-label-wallet" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/case-studies/white-label-wallet</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies/white-label-wallet" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies/white-label-wallet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies/white-label-wallet" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/case-studies/multi-tenant-saas</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies/multi-tenant-saas" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies/multi-tenant-saas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies/multi-tenant-saas" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/case-studies/multi-tenant-saas</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies/multi-tenant-saas" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies/multi-tenant-saas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies/multi-tenant-saas" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/case-studies/performance-and-migrations</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies/performance-and-migrations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies/performance-and-migrations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies/performance-and-migrations" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/case-studies/performance-and-migrations</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/case-studies/performance-and-migrations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/case-studies/performance-and-migrations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/case-studies/performance-and-migrations" />
   </url>
   <url>
     <loc>https://www.ramirotoulemonde.com.ar/experience</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/experience" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/experience" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/experience" />
   </url>
   <url>
-    <loc>https://www.ramirotoulemonde.com.ar/interests</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://www.ramirotoulemonde.com.ar/es/experience</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/experience" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/experience" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/experience" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/expertise</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/expertise" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/expertise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/expertise" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/expertise</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/expertise" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/expertise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/expertise" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/about</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/about" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/about</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/about" />
   </url>
   <url>
     <loc>https://www.ramirotoulemonde.com.ar/contact</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/contact" />
+  </url>
+  <url>
+    <loc>https://www.ramirotoulemonde.com.ar/es/contact</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/contact" />
   </url>
 </urlset>

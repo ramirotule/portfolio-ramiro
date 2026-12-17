@@ -1,44 +1,111 @@
 @import "tailwindcss";
 
-@theme {
-  --color-primary: #a1faff;
-  --color-secondary: #d575ff;
-  --color-tertiary: #f3ffca;
-  --color-background: #0e0e0f;
-  --color-surface: #0e0e0f;
-  --color-surface-container: #1a191b;
-  --color-surface-high: #201f21;
-  --color-surface-highest: #262627;
-  
-  --font-display: "Space Grotesk", sans-serif;
-  --font-body: "Inter", sans-serif;
-  
-  --radius-none: 0px;
+/* Design tokens: one neutral scale + one accent, for light and dark themes. */
+:root,
+[data-theme="dark"] {
+  --bg: #0b0f14;
+  --surface: #121821;
+  --surface-2: #18202b;
+  --border: #232d3a;
+  --text: #e8edf2;
+  --muted: #9aa6b5;
+  --subtle: #7f8c9d;
+  --accent: #5ec2b7;
+  --accent-strong: #7fd6cc;
+  --accent-contrast: #062521;
+  --accent-soft: rgb(94 194 183 / 0.12);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #fafbfc;
+  --surface: #ffffff;
+  --surface-2: #f1f4f7;
+  --border: #dfe4ea;
+  --text: #0f1720;
+  --muted: #4f5b69;
+  --subtle: #5f6b7a;
+  --accent: #0b7a70;
+  --accent-strong: #086159;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgb(11 122 112 / 0.09);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
   body {
-    @apply bg-background text-white font-body;
+    @apply bg-bg text-fg font-sans antialiased;
     margin: 0;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
   }
-  
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-display font-bold uppercase tracking-tight;
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--text);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
-/* Glassmorphism utility */
-.glass {
-  background: rgba(38, 38, 39, 0.4);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(72, 72, 73, 0.15);
-}
-
-/* Neon Glow utilities */
-.glow-primary {
-  box-shadow: 0 0 20px rgba(161, 250, 255, 0.2);
-}
-
-.glow-secondary {
-  box-shadow: 0 0 20px rgba(213, 117, 255, 0.2);
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.14em] text-muted;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition-colors;
+    @apply bg-accent text-accent-contrast hover:bg-accent-strong disabled:opacity-60;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition-colors;
+    @apply border border-line bg-surface text-fg hover:border-accent hover:text-accent;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-surface;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-md border border-line bg-surface-2 px-2 py-0.5 font-mono text-[11px] text-muted;
+  }
+  .link {
+    @apply text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent;
+  }
+  .prose-body p {
+    @apply leading-relaxed text-muted;
+  }
 }

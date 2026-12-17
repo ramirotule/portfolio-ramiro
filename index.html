@@ -1,58 +1,81 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ramiro Toulemonde | Senior React & React Native Developer</title>
-    <!-- SEO Meta Tags -->
-    <meta
-      name="robots"
-      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-    />
+    <title>Ramiro Toulemonde · Senior Software Engineer (React, React Native, TypeScript)</title>
     <meta
       name="description"
-      content="Portfolio of Ramiro Toulemonde, Senior Frontend Engineer and System Analyst from Argentina, specializing in React.js, React Native, Next.js, TypeScript and high-performance digital products."
-    />
-    <meta
-      name="keywords"
-      content="Frontend, Developer, React, React Native, TypeScript, UI/UX, Portfolio, Ramiro Toulemonde"
+      content="Senior Software Engineer with 7+ years building web and mobile products with React, React Native and TypeScript. Multi-tenant architecture, PostgreSQL backends and AI-powered features. Remote from Argentina."
     />
     <meta name="author" content="Ramiro Toulemonde" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0b0f14" />
+    <link rel="canonical" href="https://www.ramirotoulemonde.com.ar/" />
+    <link rel="alternate" hreflang="en" href="https://www.ramirotoulemonde.com.ar/" />
+    <link rel="alternate" hreflang="es" href="https://www.ramirotoulemonde.com.ar/es" />
+    <link rel="alternate" hreflang="x-default" href="https://www.ramirotoulemonde.com.ar/" />
 
-    <!-- Open Graph / LinkedIn / Facebook -->
+    <!-- Open Graph / LinkedIn -->
     <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Ramiro Toulemonde | Senior Frontend Engineer"
-    />
+    <meta property="og:site_name" content="Ramiro Toulemonde" />
+    <meta property="og:title" content="Ramiro Toulemonde · Senior Software Engineer" />
     <meta
       property="og:description"
-      content="Crafting logic-driven, scalable interfaces. Senior Frontend Engineer with 7+ years of experience in React, React Native & TypeScript."
+      content="I build web and mobile products end to end: React, React Native, TypeScript, PostgreSQL and AI-powered features."
     />
+    <meta property="og:url" content="https://www.ramirotoulemonde.com.ar/" />
+    <meta property="og:image" content="https://www.ramirotoulemonde.com.ar/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Fonts -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Fonts -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="mask-icon" href="/favicon.svg" color="#00FFFF" />
-    <link rel="alternate icon" type="image/png" href="/favicon-32x32.png" />
+    <!-- Set the theme before first paint to avoid a flash. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
 
-    <!-- Umami Analytics -->
-    <script
-      defer
-      src="https://cloud.umami.is/script.js"
-      data-website-id="23fc779d-abc3-4d0d-a217-b4992c5f53c9"
-    ></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ramiro Toulemonde",
+        "jobTitle": "Senior Software Engineer",
+        "url": "https://www.ramirotoulemonde.com.ar",
+        "address": { "@type": "PostalAddress", "addressLocality": "Santa Rosa", "addressCountry": "AR" },
+        "sameAs": ["https://www.linkedin.com/in/ramirotoulemonde", "https://github.com/ramirotule"],
+        "knowsAbout": ["React", "React Native", "TypeScript", "Next.js", "PostgreSQL", "Multi-tenant architecture", "LLM integration"]
+      }
+    </script>
+
+    <!-- Umami Analytics (privacy-friendly, no cookies) -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="23fc779d-abc3-4d0d-a217-b4992c5f53c9"></script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 2rem">
+        Ramiro Toulemonde, Senior Software Engineer (React, React Native, TypeScript).
+        <a href="https://www.linkedin.com/in/ramirotoulemonde">LinkedIn</a> ·
+        <a href="https://github.com/ramirotule">GitHub</a> ·
+        <a href="mailto:ramiro.toulemonde@gmail.com">Email</a>
+      </p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
