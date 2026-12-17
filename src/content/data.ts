@@ -45,14 +45,22 @@ export const JOBS: JobMeta[] = [
 
 export const PROJECTS: ProjectMeta[] = [
   {
-    id: "nodo-core",
-    categories: ["fullstack", "ai"],
+    id: "flowinmo",
+    categories: ["fullstack"],
     status: "development",
-    stack: ["Next.js", "React", "Supabase", "PostgreSQL", "Turborepo", "Gemini"],
+    stack: ["React", "Vite", "TypeScript", "Supabase", "PostgreSQL", "Turborepo"],
     image: "/assets/nodoinmo.webp",
     repo: "https://github.com/nodocoreIT/nodo-core",
     caseStudy: "multi-tenant-saas",
     featured: true,
+  },
+  {
+    id: "flowclinica",
+    categories: ["fullstack", "ai"],
+    status: "development",
+    stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Gemini", "Jitsi (JaaS)", "Mercado Pago"],
+    repo: "https://github.com/nodocoreIT/nodo-core",
+    caseStudy: "multi-tenant-saas",
   },
   {
     id: "flowrepara",

@@ -184,11 +184,17 @@ export const es: Content = {
     labels: { demo: "Demo", tryDemo: "Probar demo", repo: "Código", caseStudy: "Caso de estudio", role: "Mi rol" },
     disclaimer: "Los proyectos independientes son trabajo personal, no empleo. Las etiquetas de estado reflejan su situación real.",
     items: {
-      "nodo-core": {
-        title: "Nodo Core",
-        summary: "Plataforma SaaS multi-tenant con productos verticales para inmobiliarias, clínicas, concesionarias y finanzas personales.",
-        role: "Arquitecto y desarrollador principal (~1.150 commits)",
-        highlights: ["Más de 230 migraciones PostgreSQL con row-level security", "12 Edge Functions y ~90 route handlers", "Tests de integración de aislamiento de datos entre tenants", "IA: notas clínicas SOAP a partir de la transcripción de la consulta (Gemini)"],
+      flowinmo: {
+        title: "FlowInmo",
+        summary: "SaaS de gestión inmobiliaria: propiedades, contratos de alquiler, cobros y portales para propietarios e inquilinos.",
+        role: "Arquitecto y desarrollador principal",
+        highlights: ["Contratos de alquiler con actualización por IPC", "Portales de propietario e inquilino, cobros, caja, gastos y reclamos", "Publicación de propiedades en Facebook e Instagram (Meta)", "Core multi-tenant compartido: más de 230 migraciones PostgreSQL con row-level security y tests de aislamiento entre tenants"],
+      },
+      flowclinica: {
+        title: "FlowClinica",
+        summary: "Telemedicina y gestión de turnos para clínicas y médicos independientes.",
+        role: "Arquitecto y desarrollador principal",
+        highlights: ["Reserva de turnos online y videoconsultas (Jitsi as a Service)", "Portal médico: turnos, pacientes, recetas, órdenes de estudio e interconsultas", "IA: notas clínicas SOAP a partir de la transcripción de la consulta (Gemini)", "Recordatorios automáticos de turnos y cobros con Mercado Pago"],
       },
       flowrepara: {
         title: "FlowRepara",
@@ -320,7 +326,7 @@ export const es: Content = {
       },
       "multi-tenant-saas": {
         title: "SaaS multi-tenant sobre PostgreSQL",
-        subtitle: "Aislamiento de tenants testeado en Nodo Core y FlowRepara",
+        subtitle: "Aislamiento de tenants testeado en FlowInmo, FlowClinica y FlowRepara",
         kind: "Producto independiente",
         role: "Arquitecto y desarrollador principal",
         period: "2026 – actualidad",
@@ -352,7 +358,7 @@ export const es: Content = {
           { decision: "Supabase", alternative: "Un servicio de API propio desde el día uno", why: "Auth, RLS y storage listos. Sumaría un servicio dedicado para jobs largos y más observabilidad." },
           { decision: "Stack local con Docker (Postgres + PostgREST + GoTrue)", alternative: "Testear solo contra la nube", why: "Tests de integración rápidos, gratuitos y reproducibles." },
         ],
-        testing: ["~119 archivos de test en Nodo Core (Vitest, línea base de seguridad, aislamiento de storage).", "FlowRepara: tests unitarios, tests SQL sobre Postgres 17 efímero, tests de integración HTTP a través de auth y REST, y 15 flujos E2E con Playwright."],
+        testing: ["~119 archivos de test en el monorepo de FlowInmo y FlowClinica (Vitest, línea base de seguridad, aislamiento de storage).", "FlowRepara: tests unitarios, tests SQL sobre Postgres 17 efímero, tests de integración HTTP a través de auth y REST, y 15 flujos E2E con Playwright."],
         results: ["Un núcleo multi-tenant funcionando y varias apps verticales en desarrollo activo.", "Una línea base de seguridad automatizada: los tests fallan si un tenant puede acceder a datos de otro.", "Un documento de estado que dice sin vueltas qué funciona y qué no."],
         next: ["Un servicio de API dedicado (Node/Fastify) con OpenAPI para webhooks y jobs en segundo plano.", "Seguimiento de errores y trazas con OpenTelemetry.", "Asistente de diagnóstico con IA, recuperación de contexto y evaluaciones en FlowRepara."],
       },

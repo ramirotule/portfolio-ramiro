@@ -184,11 +184,17 @@ export const en: Content = {
     labels: { demo: "Live demo", tryDemo: "Try the demo", repo: "Code", caseStudy: "Case study", role: "My role" },
     disclaimer: "Independent projects are personal work, not employment. Status labels reflect their real state.",
     items: {
-      "nodo-core": {
-        title: "Nodo Core",
-        summary: "A multi-tenant SaaS platform with vertical products for real estate agencies, clinics, car dealers and personal finance.",
-        role: "Architect and main developer (~1,150 commits)",
-        highlights: ["230+ PostgreSQL migrations with row-level security", "12 Edge Functions and ~90 API route handlers", "Integration tests for cross-tenant data isolation", "AI: SOAP clinical notes from consultation transcripts (Gemini)"],
+      flowinmo: {
+        title: "FlowInmo",
+        summary: "Real estate management SaaS for agencies: properties, rental contracts, payments and owner and tenant portals.",
+        role: "Architect and main developer",
+        highlights: ["Rental contracts with IPC-based rent adjustments", "Owner and tenant portals, payments, cash box, expenses and claims", "Property publishing to Facebook and Instagram (Meta)", "Shared multi-tenant core: 230+ PostgreSQL migrations with row-level security and cross-tenant isolation tests"],
+      },
+      flowclinica: {
+        title: "FlowClinica",
+        summary: "Telemedicine and appointment management for clinics and independent doctors.",
+        role: "Architect and main developer",
+        highlights: ["Online booking and video consultations (Jitsi as a Service)", "Doctor portal: appointments, patients, prescriptions, study orders and referrals", "AI: SOAP clinical notes from consultation transcripts (Gemini)", "Automated appointment reminders and Mercado Pago payments"],
       },
       flowrepara: {
         title: "FlowRepara",
@@ -320,7 +326,7 @@ export const en: Content = {
       },
       "multi-tenant-saas": {
         title: "Multi-tenant SaaS on PostgreSQL",
-        subtitle: "Tested tenant isolation in Nodo Core and FlowRepara",
+        subtitle: "Tested tenant isolation in FlowInmo, FlowClinica and FlowRepara",
         kind: "Independent product work",
         role: "Architect and main developer",
         period: "2026 – present",
@@ -352,7 +358,7 @@ export const en: Content = {
           { decision: "Supabase", alternative: "Custom API service from day one", why: "Auth, RLS and storage out of the box. I'd add a dedicated service for long-running jobs and deeper observability." },
           { decision: "Local stack with Docker (Postgres + PostgREST + GoTrue)", alternative: "Testing only against the cloud", why: "Fast, free and reproducible integration tests." },
         ],
-        testing: ["~119 test files in Nodo Core (Vitest, security baseline, storage isolation).", "FlowRepara: unit tests, SQL tests on ephemeral Postgres 17, HTTP integration tests through the auth and REST layers, and 15 Playwright E2E flows."],
+        testing: ["~119 test files in the FlowInmo and FlowClinica monorepo (Vitest, security baseline, storage isolation).", "FlowRepara: unit tests, SQL tests on ephemeral Postgres 17, HTTP integration tests through the auth and REST layers, and 15 Playwright E2E flows."],
         results: ["A working multi-tenant core and several vertical apps in active development.", "An automated security baseline: tests fail if any tenant can reach another tenant's data.", "An implementation status document that states plainly what works and what doesn't."],
         next: ["A dedicated API service (Node/Fastify) with OpenAPI for webhooks and background jobs.", "Error tracking and OpenTelemetry traces.", "AI diagnostic assistant with retrieval and evaluations in FlowRepara."],
       },
