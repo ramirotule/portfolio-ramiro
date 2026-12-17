@@ -192,9 +192,9 @@ export const es: Content = {
       },
       flowclinica: {
         title: "FlowClinica",
-        summary: "Telemedicina y gestión de turnos para clínicas y médicos independientes.",
+        summary: "Telemedicina y gestión de turnos con dos portales en una misma app: pacientes y médicos entran cada uno a sus propias herramientas.",
         role: "Arquitecto y desarrollador principal",
-        highlights: ["Reserva de turnos online y videoconsultas (Jitsi as a Service)", "Portal médico: turnos, pacientes, recetas, órdenes de estudio e interconsultas", "IA: notas clínicas SOAP a partir de la transcripción de la consulta (Gemini)", "Recordatorios automáticos de turnos y cobros con Mercado Pago"],
+        highlights: ["Portal del paciente: busca médicos registrados en el portal, pide turnos, carga sus estudios médicos y consulta recetas e historial clínico", "Portal del médico: cola de pacientes, videoconsultas (Jitsi as a Service), recetas, pedidos de estudio e informes con dictado por voz", "Interconsultas por chat interno entre colegas, agenda, cobros (Mercado Pago) y recordatorios automáticos", "IA: notas clínicas SOAP a partir de la transcripción de la consulta (Gemini)"],
       },
       flowrepara: {
         title: "FlowRepara",

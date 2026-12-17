@@ -192,9 +192,9 @@ export const en: Content = {
       },
       flowclinica: {
         title: "FlowClinica",
-        summary: "Telemedicine and appointment management for clinics and independent doctors.",
+        summary: "Telemedicine and appointment management with two portals in one app: patients and doctors each sign in to their own tools.",
         role: "Architect and main developer",
-        highlights: ["Online booking and video consultations (Jitsi as a Service)", "Doctor portal: appointments, patients, prescriptions, study orders and referrals", "AI: SOAP clinical notes from consultation transcripts (Gemini)", "Automated appointment reminders and Mercado Pago payments"],
+        highlights: ["Patient portal: find doctors registered on the platform, book appointments, upload medical studies, see prescriptions and clinical history", "Doctor portal: patient queue, video consultations (Jitsi as a Service), prescriptions, study orders and voice-dictated reports", "Referrals through an internal chat between doctors, schedule, payments (Mercado Pago) and automated reminders", "AI: SOAP clinical notes from consultation transcripts (Gemini)"],
       },
       flowrepara: {
         title: "FlowRepara",

@@ -59,6 +59,7 @@ export const PROJECTS: ProjectMeta[] = [
     categories: ["fullstack", "ai"],
     status: "development",
     stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Gemini", "Jitsi (JaaS)", "Mercado Pago"],
+    image: "/assets/flowclinica.webp",
     repo: "https://github.com/nodocoreIT/nodo-core",
     caseStudy: "multi-tenant-saas",
   },
