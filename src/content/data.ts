@@ -37,7 +37,7 @@ export const JOBS: JobMeta[] = [
     id: "ram",
     company: "RAM Informática",
     start: "2008",
-    end: "2019",
+    end: "2021",
     location: { en: "Santa Rosa, Argentina", es: "Santa Rosa, Argentina" },
     stack: ["Custom software", "IT services"],
   },

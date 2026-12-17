@@ -34,7 +34,7 @@ export const es: Content = {
   proof: [
     { value: "~30k", label: "usuarios diarios en una plataforma fitness en la que desarrollé funcionalidades" },
     { value: "60 → 95", label: "performance en Lighthouse tras una migración de UI" },
-    { value: "0.69 → 0.83", label: "versiones de React Native migradas en dos sprints" },
+    { value: "0.73 → 0.86", label: "versiones de React Native migradas en un mes" },
     { value: "230+", label: "migraciones PostgreSQL en mi SaaS multi-tenant" },
   ],
   home: {
@@ -42,7 +42,7 @@ export const es: Content = {
     selectedWorkIntro: "Trabajo profesional y productos propios, claramente identificados.",
     allProjects: "Todos los proyectos",
     experienceTitle: "Experiencia",
-    experienceIntro: "Equipos de producto de EE. UU. y LATAM, modernización en el sector público y 11 años con mi propia empresa de software.",
+    experienceIntro: "Equipos de producto de EE. UU. y LATAM, modernización en el sector público y 13 años con mi propia empresa de software.",
     fullExperience: "Experiencia completa",
     caseStudiesTitle: "Casos de estudio",
     caseStudiesIntro: "Cómo encaro la arquitectura, los trade-offs y el testing.",
@@ -64,7 +64,7 @@ export const es: Content = {
     storyTitle: "Cómo llegué hasta acá",
     story: [
       { period: "2005 – 2008", title: "Sistemas del sector público", text: "Empecé desarrollando sistemas administrativos en Visual FoxPro en la Administración Provincial del Agua (A.P.A.)." },
-      { period: "2008 – 2019", title: "Mi propia empresa", text: "Fundé RAM Informática: 11 años de software a medida, reparación de hardware y venta de productos informáticos, incluido un sistema de laboratorio de análisis de agua para el gobierno provincial. Ahí aprendí a pensar en usuarios, costos y mantenimiento." },
+      { period: "2008 – 2021", title: "Mi propia empresa", text: "Fundé RAM Informática: 13 años de software a medida, reparación de hardware y venta de productos informáticos, incluido un sistema de laboratorio de análisis de agua para el gobierno provincial. Ahí aprendí a pensar en usuarios, costos y mantenimiento." },
       { period: "2019 – 2022", title: "Modernización", text: "Volví a A.P.A. como Frontend Developer para migrar módulos legacy de FoxPro a aplicaciones React." },
       { period: "2022 – 2026", title: "Equipos de producto internacionales", text: "En Temperies trabajé para clientes de EE. UU. y Chile en fitness, identidad y salud; mentoreé a dos desarrolladores junior y fui entrevistador técnico." },
       { period: "2026 – hoy", title: "Arquitectura y productos completos", text: "Desarrollé el MVP de una billetera multi-tenant en React Native en WES IT (sep. – dic. 2026) y, por mi cuenta, productos SaaS multi-tenant con IA." },
@@ -113,7 +113,7 @@ export const es: Content = {
         bullets: [
           "FasterWay (EE. UU., ~30.000 usuarios diarios): desarrollé funcionalidades de ayuno intermitente y seguimiento de salud en React Native y React, y la capa de UI del registro de comidas con IA por voz y foto (servicio de terceros).",
           "Implementé i18next en la app mobile y la plataforma web de coaches: detección de idioma, cambio dinámico y formatos por locale.",
-          "Migré React Native 0.69 → 0.77 → 0.83 en dos sprints como uno de tres ingenieros, parcheando librerías incompatibles para desbloquear publicaciones en App Store y Google Play.",
+          "Migré React Native 0.73 → 0.77 → 0.86 en un mes como uno de tres ingenieros, parcheando librerías incompatibles para desbloquear publicaciones en App Store y Google Play.",
           "Arculix (EE. UU., gestión de identidad y acceso): reemplacé Blueprint JS por Material UI e incorporé lazy loading en un equipo de tres, llevando Lighthouse de 60 a 95; desarrollé pantallas de SSO y 2FA con Storybook y tests con Jest/RTL.",
           "UMOV (Chile) y SecureAuth (EE. UU.): construí un back office de administración de clínicas desde Figma y un proyecto de theming dinámico y rebranding para un producto IAM.",
           "Mentoreé a dos desarrolladores junior durante un año y fui entrevistador técnico en unos seis procesos de selección.",
@@ -131,7 +131,7 @@ export const es: Content = {
         role: "Fundador · Desarrollador y Técnico en hardware",
         context: "Software a medida, reparación de hardware y venta de productos informáticos.",
         bullets: [
-          "Dirigí la empresa durante 11 años: relevamiento con clientes, presupuestos, desarrollo y soporte.",
+          "Dirigí la empresa durante 13 años: relevamiento con clientes, presupuestos, desarrollo y soporte.",
           "Reparé y mantuve equipos, y vendí hardware y productos informáticos a particulares y empresas.",
           "Desarrollé un sistema de laboratorio de análisis de agua utilizado por el gobierno provincial.",
         ],
@@ -164,7 +164,7 @@ export const es: Content = {
       { title: "Apps white-label y multi-tenant", text: "Un núcleo compartido con contratos tipados de tema, textos y funcionalidades, y configuración y builds por tenant. Aplicado profesionalmente en una billetera React Native." },
       { title: "Aislamiento de tenants en la base de datos", text: "Row-level security en cada tabla con datos de tenant, operaciones privilegiadas mediante funciones SECURITY DEFINER y tests que intentan cruzar tenants y deben fallar." },
       { title: "Monorepos modulares", text: "Turborepo y pnpm workspaces con paquetes compartidos, y una guía para sumar rápidamente un nuevo producto vertical." },
-      { title: "Modernización incremental", text: "Visual FoxPro → React, Blueprint → Material UI, React Native 0.69 → 0.83: migrar detrás de wrappers y en saltos chicos, verificando en cada paso." },
+      { title: "Modernización incremental", text: "Visual FoxPro → React, Blueprint → Material UI, React Native 0.73 → 0.86: migrar detrás de wrappers y en saltos chicos, verificando en cada paso." },
       { title: "Estado del servidor vs. del cliente", text: "TanStack Query para caché, reintentos e invalidación; un store chico (Zustand) para la UI; nada de un store global para todo." },
       { title: "Testing en capas", text: "Unitarios para la lógica, tests de componentes para el comportamiento, tests SQL para las reglas de datos y E2E (Maestro, Playwright) para los flujos críticos." },
     ],
@@ -192,7 +192,7 @@ export const es: Content = {
       },
       flowrepara: {
         title: "FlowRepara",
-        summary: "SaaS de gestión para talleres de reparación, nacido de mis 11 años con una empresa de servicio técnico.",
+        summary: "SaaS de gestión para talleres de reparación, nacido de mis 13 años con una empresa de servicio técnico.",
         role: "Único desarrollador",
         highlights: ["RBAC con 10 roles aplicado en la base de datos", "Tests SQL en Postgres real: aislamiento, concurrencia, kardex", "15 flujos E2E con Playwright", "Portal del cliente con token para aprobar presupuestos"],
       },
@@ -325,7 +325,7 @@ export const es: Content = {
         role: "Arquitecto y desarrollador principal",
         period: "2026 – actualidad",
         problem: "Las pymes de mi región (inmobiliarias, clínicas, concesionarias, talleres) funcionan con planillas y WhatsApp. Quería un núcleo de plataforma que diera vida a varios productos verticales, vendidos a muchas empresas independientes que nunca deben ver los datos de otras.",
-        context: "Dirigí una empresa de servicios IT durante 11 años y veía siempre las mismas necesidades operativas. Los precios tienen que funcionar para empresas chicas, así que el stack debe ser barato de operar y rápido de evolucionar.",
+        context: "Dirigí una empresa de servicios IT durante 13 años y veía siempre las mismas necesidades operativas. Los precios tienen que funcionar para empresas chicas, así que el stack debe ser barato de operar y rápido de evolucionar.",
         architecture: {
           diagram: [
             { label: "Apps Next.js / React", detail: "una por vertical" },
@@ -358,7 +358,7 @@ export const es: Content = {
       },
       "performance-and-migrations": {
         title: "Performance y modernización",
-        subtitle: "Lighthouse de 60 a 95 y React Native de 0.69 a 0.83",
+        subtitle: "Lighthouse de 60 a 95 y React Native de 0.73 a 0.86",
         kind: "Profesional · Temperies",
         role: "Senior Frontend Engineer",
         period: "2022 – 2026",
@@ -376,7 +376,7 @@ export const es: Content = {
             "Arculix: reemplazamos Blueprint JS por Material UI detrás de wrappers compartidos para migrar pantallas de forma incremental.",
             "Lazy loading por ruta y limpieza de dependencias para achicar el bundle inicial.",
             "Componentes reutilizables en Storybook para que el cliente los revisara de forma aislada.",
-            "FasterWay: React Native actualizado en dos saltos (0.69 → 0.77 → 0.83) para aislar las roturas.",
+            "FasterWay: React Native actualizado en dos saltos (0.73 → 0.77 → 0.86) para aislar las roturas.",
           ],
         },
         challenges: [
@@ -385,7 +385,7 @@ export const es: Content = {
         ],
         decisions: [
           { decision: "Reemplazar la librería de UI", alternative: "Optimizar alrededor de Blueprint", why: "Blueprint también bloqueaba cambios de diseño, así que la migración rindió doble." },
-          { decision: "Actualización de React Native en dos saltos", alternative: "Un solo salto a 0.83", why: "Menor radio de impacto: más fácil encontrar qué cambio rompió qué." },
+          { decision: "Actualización de React Native en dos saltos", alternative: "Un solo salto a 0.86", why: "Menor radio de impacto: más fácil encontrar qué cambio rompió qué." },
         ],
         testing: ["Jest y React Testing Library para flujos críticos de administración (usuarios, SSO y 2FA).", "Pruebas de regresión de los flujos mobile clave en iOS y Android tras cada salto."],
         results: ["Puntaje de performance en Lighthouse de 60 a 95 (equipo de tres).", "Publicaciones de React Native desbloqueadas y en regla con ambas tiendas (uno de tres ingenieros)."],
