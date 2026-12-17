@@ -57,7 +57,7 @@ export const en: Content = {
     paragraphs: [
       "I'm a Senior Software Engineer based in Santa Rosa, Argentina, working remotely with teams in the U.S. and LATAM. My core is React, React Native and TypeScript: mobile apps released to the stores, web apps with real performance budgets, and the testing that keeps both healthy.",
       "Before software was my full-time job, I was a hardware repair technician and sold computer products at my own business. Fixing machines at the counter and helping customers choose what to buy taught me to diagnose problems end to end, explain technical things in plain language and keep the business side in mind.",
-      "Today I work on a white-label, multi-tenant digital wallet in React Native. In my own products I go further down the stack: PostgreSQL data models with row-level security and role-based access, serverless functions, integrations and tests that prove tenants stay isolated.",
+      "Most recently I built the MVP of a white-label, multi-tenant digital wallet in React Native at WES IT. In my own products I go further down the stack: PostgreSQL data models with row-level security and role-based access, serverless functions, integrations and tests that prove tenants stay isolated.",
       "For me, soft skills are as fundamental as technical ones, and they're what I've always stood out for: clear communication, empathy, ownership and keeping a team calm and aligned when things get hard. Good software comes from people who work well together.",
       "I'm now applying that product mindset to AI. I build features with structured LLM outputs and realtime voice, and I'm focusing on the parts most demos skip: evaluations, retrieval and observability. I'm honest about where I am. My seniority comes from software engineering, and AI is the direction I'm growing in.",
     ],
@@ -67,7 +67,7 @@ export const en: Content = {
       { period: "2008 – 2019", title: "My own business", text: "Founded RAM Informática: custom software, hardware repair and sales of computer products for 11 years, including a water-analysis laboratory system for the provincial government. It taught me to think about users, cost and maintenance." },
       { period: "2019 – 2022", title: "Modernization", text: "Back at A.P.A. as a Frontend Developer, migrating legacy FoxPro modules to React single-page applications." },
       { period: "2022 – 2026", title: "International product teams", text: "At Temperies I worked for U.S. and Chilean clients in fitness, identity and healthcare, mentored two junior developers and interviewed candidates." },
-      { period: "2026 – today", title: "Architecture and full products", text: "Building a multi-tenant React Native wallet at WES IT, and multi-tenant SaaS products with AI features on my own." },
+      { period: "2026 – today", title: "Architecture and full products", text: "Built the MVP of a multi-tenant React Native wallet at WES IT (Sep – Dec 2026), and multi-tenant SaaS products with AI features on my own." },
     ],
     howTitle: "How I work",
     how: [
@@ -287,7 +287,7 @@ export const en: Content = {
         subtitle: "A white-label React Native digital wallet",
         kind: "Professional · WES IT",
         role: "Senior Frontend Engineer (React Native)",
-        period: "Sep 2026 – present",
+        period: "Sep 2026 – Dec 2026",
         notice: "Anonymized: no code, screenshots, client names or internal details from the employer.",
         problem: "A fintech company ran a single-brand digital wallet. To offer it to partner brands, it needed several branded apps without maintaining one fork per brand, where every fix, release and compliance review gets multiplied.",
         context: "Each brand needs its own look, copy, assets and store listing, while account, payments and identity flows must behave the same everywhere.",

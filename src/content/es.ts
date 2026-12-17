@@ -57,7 +57,7 @@ export const es: Content = {
     paragraphs: [
       "Soy Senior Software Engineer, vivo en Santa Rosa (Argentina) y trabajo en forma remota con equipos de EE. UU. y LATAM. Mi núcleo es React, React Native y TypeScript: apps mobile publicadas en las tiendas, aplicaciones web con objetivos reales de performance y el testing que mantiene sanos a ambos.",
       "Antes de que el software fuera mi trabajo de tiempo completo, fui técnico en reparación de hardware y vendí productos informáticos en mi propio negocio. Arreglar equipos en el mostrador y ayudar a cada cliente a elegir qué comprar me enseñó a diagnosticar problemas de punta a punta, explicar lo técnico en lenguaje simple y no perder de vista el negocio.",
-      "Hoy trabajo en una billetera digital white-label y multi-tenant en React Native. En mis propios productos voy más abajo en el stack: modelos de datos en PostgreSQL con row-level security y control de acceso por roles, funciones serverless, integraciones y tests que demuestran que los tenants quedan aislados.",
+      "Lo más reciente: desarrollé el MVP de una billetera digital white-label y multi-tenant en React Native en WES IT. En mis propios productos voy más abajo en el stack: modelos de datos en PostgreSQL con row-level security y control de acceso por roles, funciones serverless, integraciones y tests que demuestran que los tenants quedan aislados.",
       "Para mí las soft skills son tan fundamentales como las técnicas, y es algo en lo que siempre me destaqué: comunicación clara, empatía, compromiso y mantener al equipo tranquilo y alineado cuando las cosas se complican. El buen software sale de personas que trabajan bien juntas.",
       "Ahora aplico esa mentalidad de producto a la IA. Construyo funcionalidades con salidas estructuradas de LLM y voz en tiempo real, y me enfoco en lo que la mayoría de las demos omite: evaluaciones, recuperación de contexto y observabilidad. Soy honesto sobre dónde estoy: mi seniority viene de la ingeniería de software, y la IA es la dirección en la que estoy creciendo.",
     ],
@@ -67,7 +67,7 @@ export const es: Content = {
       { period: "2008 – 2019", title: "Mi propia empresa", text: "Fundé RAM Informática: 11 años de software a medida, reparación de hardware y venta de productos informáticos, incluido un sistema de laboratorio de análisis de agua para el gobierno provincial. Ahí aprendí a pensar en usuarios, costos y mantenimiento." },
       { period: "2019 – 2022", title: "Modernización", text: "Volví a A.P.A. como Frontend Developer para migrar módulos legacy de FoxPro a aplicaciones React." },
       { period: "2022 – 2026", title: "Equipos de producto internacionales", text: "En Temperies trabajé para clientes de EE. UU. y Chile en fitness, identidad y salud; mentoreé a dos desarrolladores junior y fui entrevistador técnico." },
-      { period: "2026 – hoy", title: "Arquitectura y productos completos", text: "Desarrollo una billetera multi-tenant en React Native en WES IT, y por mi cuenta, productos SaaS multi-tenant con IA." },
+      { period: "2026 – hoy", title: "Arquitectura y productos completos", text: "Desarrollé el MVP de una billetera multi-tenant en React Native en WES IT (sep. – dic. 2026) y, por mi cuenta, productos SaaS multi-tenant con IA." },
     ],
     howTitle: "Cómo trabajo",
     how: [
@@ -287,7 +287,7 @@ export const es: Content = {
         subtitle: "Una billetera digital white-label en React Native",
         kind: "Profesional · WES IT",
         role: "Senior Frontend Engineer (React Native)",
-        period: "Sep 2026 – actualidad",
+        period: "Sep 2026 – Dic 2026",
         notice: "Anonimizado: sin código, capturas, nombres de clientes ni detalles internos del empleador.",
         problem: "Una empresa fintech tenía una billetera digital de marca única. Para ofrecerla a marcas asociadas necesitaba varias apps con marca propia, sin mantener un fork por marca, donde cada corrección, publicación y revisión de cumplimiento se multiplica.",
         context: "Cada marca necesita su propia estética, textos, assets y ficha en las tiendas, mientras que los flujos de cuenta, pagos e identidad deben comportarse igual en todas.",

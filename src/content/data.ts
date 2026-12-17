@@ -13,7 +13,7 @@ export const JOBS: JobMeta[] = [
     id: "wes",
     company: "WES IT",
     start: "2026-09",
-    end: null,
+    end: "2026-12",
     location: { en: "Remote · Argentina", es: "Remoto · Argentina" },
     stack: ["React Native", "TypeScript", "Zustand", "TanStack Query", "React Navigation", "Jest", "RNTL", "Maestro", "Firebase"],
   },
