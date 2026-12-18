@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#2F7A6D"/>
-  <text x="50%" y="53%" dominant-baseline="middle" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="25" letter-spacing="0.5" fill="#E6F4F1">RT</text>
+  <rect width="64" height="64" fill="#367870"/>
+  <path fill="#F8F8F8" transform="matrix(0.033613 0 0 -0.033613 8.655462 44.000000)" d="M226 391V592H398Q452 592 479.0 568.5Q506 545 506 493Q506 439 479.0 415.0Q452 391 398 391ZM69 714V0H226V279H383Q442 279 468.0 253.0Q494 227 502 171Q508 128 511.0 81.0Q514 34 527 0H684Q673 15 667.5 36.5Q662 58 659.5 82.0Q657 106 656.0 129.0Q655 152 654 169Q652 196 646.5 223.0Q641 250 629.0 272.5Q617 295 598.0 311.5Q579 328 550 336V338Q610 362 636.5 408.0Q663 454 663 517Q663 558 648.5 593.5Q634 629 606.5 656.0Q579 683 540.5 698.5Q502 714 454 714Z"/>
+  <path fill="#F8F8F8" transform="matrix(0.033613 0 0 -0.033613 32.924370 44.000000)" d="M227 582V0H384V582H598V714H13V582Z"/>
 </svg>
